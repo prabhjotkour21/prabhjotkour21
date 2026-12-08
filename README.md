@@ -49,7 +49,7 @@ Full-stack CRM with React.js + Express.js, featuring AI Smart Search & Deal Inte
 ---
 
 ### 🎓 Background
-- MCA (Distance Learning) — Vivekananda Global University, Jaipur *(Expected 2027)*
+- MCA — Vivekananda Global University, Jaipur *(Expected 2027)*
 - Full Stack Development — Masai School, Bangalore
 - B.Sc. — Sri Atam Vallabh Jain P.G. College, Rajasthan
 
